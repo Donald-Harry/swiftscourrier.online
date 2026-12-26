@@ -1,18 +1,18 @@
 <?php
 session_start();
 $host = "localhost";
-$user = "swiftscourrier_admin";
+$user = "swiftscourrier_okah_user";
 $password = 'Swiftscourrier1234@!';
-$db_name = "swiftscourrier_db";
+$db_name = "swiftscourrier_okah_db";
 $db = mysqli_connect($host, $user, $password, $db_name);
 if (mysqli_connect_errno()) {
   die("Failed to connect with MySQL: " . mysqli_connect_error());
 }
 $site_name = "swiftscourrier";
-$site_url = 'www.swiftscourrier.com';
+$site_url = 'www.swiftscourrier.online';
 $nav_config_pt = '/logistic/';
 
-$my_email = "support@swiftscourrier.com";
+$my_email = "support@swiftscourrier.online";
 
 function sanitize(&$input)
 {
