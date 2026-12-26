@@ -1,5 +1,5 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/swiftscourrier/public_html/
+    - export DEPLOYPATH=/home/swiftscourrier/swiftscourrier.online/
     - /bin/cp -R * $DEPLOYPATH
